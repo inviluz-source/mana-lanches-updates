@@ -1,0 +1,6 @@
+{
+  "versao": "1.1.0",
+  "urlZip": "https://github.com/inviluz-source/mana-lanches-updates/releases/download/v1.1.0/mana-lanches-v1.1.0.zip",
+  "sha256": "8151c61079abec877aef1141fb768d2f46b28002a7792d4e88934d3c816297c7",
+  "notas": "MANA LANCHES 1.1.0: interruptor ABERTO/FECHADO corrigido, botao Atualizar agora no painel e atualizacao automatica pelo GitHub."
+}
