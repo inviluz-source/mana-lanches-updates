@@ -1,6 +1,6 @@
 {
-  "versao": "1.5.0",
-  "urlZip": "https://github.com/inviluz-source/mana-lanches-updates/releases/download/v1.5.0/mana-lanches-v1.5.0.zip",
-  "sha256": "ebf02e1c389e506588a84936545784c7b47e1e9dee95516a8214cea92db179e9",
-  "notas": "MANA LANCHES 1.5.0: dashboard de entregadores online com mapa, convite e aplicativo do entregador."
+  "versao": "1.6.0",
+  "urlZip": "https://github.com/inviluz-source/mana-lanches-updates/releases/download/v1.6.0/mana-lanches-v1.6.0.zip",
+  "sha256": "979a8832acc4e8ac8ff2c8a19f35b015c3089c1a4373f6b48419f497bdd32409",
+  "notas": "MANA LANCHES 1.6.0: estoque com validade, contas a pagar e receber, atendente virtual de WhatsApp com simulacao, atendentes e historico."
 }
