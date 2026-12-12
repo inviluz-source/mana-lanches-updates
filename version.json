@@ -1,6 +1,1 @@
-{
-  "versao": "1.6.0",
-  "urlZip": "https://github.com/inviluz-source/mana-lanches-updates/releases/download/v1.6.0/mana-lanches-v1.6.0.zip",
-  "sha256": "979a8832acc4e8ac8ff2c8a19f35b015c3089c1a4373f6b48419f497bdd32409",
-  "notas": "MANA LANCHES 1.6.0: estoque com validade, contas a pagar e receber, atendente virtual de WhatsApp com simulacao, atendentes e historico."
-}
+{"notas":"MANA LANCHES 1.7.0: aviso automatico de status do pedido pelo WhatsApp oficial da loja (pronto, saiu para entrega e entregue), sem sair do numero pessoal de quem esta no painel; envio unico por status, falha registrada no pedido sem travar a mudanca de status, botao manual como reserva e opcao de desligar na aba WhatsApp.","sha256":"ba97ae2d168652d00dd4790e0521ec209590f046dec08f832db7b4db2248651b","urlZip":"https://github.com/inviluz-source/mana-lanches-updates/releases/download/v1.7.0/mana-lanches-v1.7.0.zip","versao":"1.7.0"}
