@@ -1,6 +1,6 @@
 {
-  "versao": "1.3.0",
-  "urlZip": "https://github.com/inviluz-source/mana-lanches-updates/releases/download/v1.3.0/mana-lanches-v1.3.0.zip",
-  "sha256": "1266249bd757f30897dd1c0c8352d86bea94032dab696af86e2e0abd3bb15516",
-  "notas": "MANA LANCHES 1.3.0: modulo de entregas, app instalavel, impressao de cupom e correcao do caixa."
+  "versao": "1.5.0",
+  "urlZip": "https://github.com/inviluz-source/mana-lanches-updates/releases/download/v1.5.0/mana-lanches-v1.5.0.zip",
+  "sha256": "ebf02e1c389e506588a84936545784c7b47e1e9dee95516a8214cea92db179e9",
+  "notas": "MANA LANCHES 1.5.0: dashboard de entregadores online com mapa, convite e aplicativo do entregador."
 }
